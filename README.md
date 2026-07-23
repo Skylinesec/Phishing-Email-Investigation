@@ -6,7 +6,7 @@ Investigate a suspicious Microsoft 365 password expiration email to determine wh
 ## Scenario
 A Finance employee reported receiving an email claiming that their Microsoft 365 password would expire within 30 minutes unless immediate action was taken.
 
-The employee did not interact with the email and requested verification from the Security Operations Center (SOC).
+The employee **did not** interact with the email and requested verification from the Security Operations Center (SOC).
 
 The objective was to determine the legitimacy of the message, identify any Indicators of Compromise (IOCs), assess business impact, and recommend appropriate containment actions.
 
