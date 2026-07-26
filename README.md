@@ -1,4 +1,5 @@
 # Phishing Email Investigation
+**Role:** SOC Analyst (Tier 1)
 ## Objective
 
 Investigate a suspicious Microsoft 365 password expiration email to determine whether it represents a legitimate notification or a phishing attempt.
