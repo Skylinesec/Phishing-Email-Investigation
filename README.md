@@ -42,4 +42,9 @@ The objective was to determine the legitimacy of the message, identify any Indic
 
 **Severity:** Medium
 
-**Recommendation:** Quarantine the email, block the sender domain, block the malicious URL, search for additional recipients, and escalate to Tier 2 for enterprise-wide IOC validation.
+**Recommendation:** 
+- Quarantine the email
+- Block the sender domain
+- Block the malicious URL
+- Search for additional recipients
+- Escalate to Tier 2 for enterprise-wide IOC validation.
