@@ -1,4 +1,4 @@
-## Lessons Learned
+## Lessons Learned 
 ### What Went Well
 - Successfully identified phishing indicators.
 - Correctly recognized typosquatting.
