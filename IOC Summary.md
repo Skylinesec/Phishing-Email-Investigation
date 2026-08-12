@@ -1,4 +1,4 @@
-## Indicators of Compromise
+## Indicators of Compromise 
 **Sender:** security@micr0soft-support.com
 
 **Domain:** micr0soft-support.com
