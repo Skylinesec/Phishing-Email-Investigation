@@ -1,4 +1,4 @@
-## Incident Report
+## Incident Report 
 **Incident Number:**
 PS-001
 ## Incident Type
